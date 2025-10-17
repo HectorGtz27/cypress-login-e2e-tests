@@ -1,0 +1,12 @@
+{
+  "name": "cypress-login-tests",
+  "version": "1.0.0",
+  "description": "Suite de pruebas E2E para página de login con Cypress",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  }
+}
